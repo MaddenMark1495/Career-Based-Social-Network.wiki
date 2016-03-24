@@ -7,6 +7,7 @@
  - Azure Setup
 
  - Github Setup
+    [GitHub](https://github.com/MaddenMark1495/Career-Based-Social-Network)
 
 ####Database
  - Finalized ERD
