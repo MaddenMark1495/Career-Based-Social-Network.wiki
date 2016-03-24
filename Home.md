@@ -14,3 +14,11 @@ LinkedOut has many features, but one of its main features is a messaging tool th
 ### Table of Contents
 
 - [Sprint 1](https://github.com/MaddenMark1495/Career-Based-Social-Network.wiki.git) 
+
+### Members
+- Scott Strothmann
+- Luke Moss
+- Yaoxuan Luan
+- Bo Song
+- Mark Madden
+
