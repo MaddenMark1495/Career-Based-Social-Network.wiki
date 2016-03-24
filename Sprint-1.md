@@ -4,7 +4,10 @@
 
 
 ####General
- - Azure Setup
+ - Azure 
+   +Hosted on a LAMP Stack (Linux, Apache2, MySQL, PHP)
+    
+
 
  - [GitHub](https://github.com/MaddenMark1495/Career-Based-Social-Network)
 
