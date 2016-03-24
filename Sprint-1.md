@@ -5,7 +5,7 @@
 
 ####General
  - Azure 
-   +Hosted on a LAMP Stack (Linux, Apache2, MySQL, PHP)
+ - Hosted on a LAMP Stack (Linux, Apache2, MySQL, PHP)
     
 
 
