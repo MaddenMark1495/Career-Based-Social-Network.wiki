@@ -16,7 +16,17 @@
 ####User Interface
  - Finalized User Interface Design
 
- ####Testing 
+####Testing 
+- Build user acceptance test scenarios 
+  -Link
+
+- Build unit test scenarios
+
+- Regression Testing
+
+-  integration testing
+
+
 
 
 
