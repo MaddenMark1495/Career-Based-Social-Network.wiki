@@ -10,9 +10,9 @@
  - [Google Drive](https://drive.google.com/open?id=0B0t_K_ZGId4eSV9mUGlhRkVLQkE)
 
 ####Database
- - Finalized ERD
+ - [Finalized ERD](https://drive.google.com/open?id=0B_Rbp0XRbRZESXd0d3JZYi1FX1U]
 
- - Database Creation
+ - [Database Creation](https://drive.google.com/open?id=0B_Rbp0XRbRZETFBDTzJkVnBzZmM)
 
 ####User Interface
  - Finalized User Interface Design
