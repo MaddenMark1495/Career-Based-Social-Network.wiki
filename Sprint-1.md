@@ -10,7 +10,7 @@
  - [Google Drive](https://drive.google.com/open?id=0B0t_K_ZGId4eSV9mUGlhRkVLQkE)
 
 ####Database
- - [Finalized ERD](https://drive.google.com/open?id=0B_Rbp0XRbRZESXd0d3JZYi1FX1U]
+ - [Finalized ERD](https://drive.google.com/open?id=0B_Rbp0XRbRZESXd0d3JZYi1FX1U)
 
  - [Database Creation](https://drive.google.com/open?id=0B_Rbp0XRbRZETFBDTzJkVnBzZmM)
 
