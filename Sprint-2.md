@@ -5,7 +5,7 @@
 ####General
 
 #####Updated Requirements Analysis and System Design 
-[Requirements Analysis ](https://github.com/MaddenMark1495/Career-Based-Social-Network/blob/master/Requirement%20Analysis%20and%20System%20Design-2.pdf)
+[Requirements Analysis ](https://github.com/MaddenMark1495/Career-Based-Social-Network/blob/master/ReqsSprintDocs/Requirement%20Analysis%20and%20System%20Design-2.pdf)
 
 
 
