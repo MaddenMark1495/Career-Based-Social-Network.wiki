@@ -78,7 +78,7 @@ Follow button will save the company information to the account, it can be implem
 
 #####DDL
 
-[Database Creation SQL](Database Creation SQL: https://github.com/MaddenMark1495/Career-Based-Social-Network/blob/master/DDL/LinkedOut.sql)
+[Database Creation SQL](https://github.com/MaddenMark1495/Career-Based-Social-Network/blob/master/DDL/LinkedOut.sql)
 
 
 
