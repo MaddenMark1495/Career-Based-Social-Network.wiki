@@ -7,10 +7,86 @@
 
 ####User Interface
 
+-Sign-in and Registering page
+-User Home Page
+-Profile Editing page
+-Profile View Page
+-Search Page
+-Job View Page
+- Company View Page
+- Group View Page
+- University View Page
+
+#####Interactive UI element 
+
+Above are the different types of screens that a user will be able to see.
+On the first page, which is the main page, signing in with a correct username and password by clicking the sign in button will take you to the second page. The second page is the version of your profile page that acts as your home page. To edit the profile, a user clicks the edit profile link from the nav bar to access the third page which allows users to edit all of their details. A user is then able to view the actual profile page by pressing the view profile link on the navigation bar, taking you to the fourth page. After signing into an account, a user is able to use the search bar. This takes the user to the fifth page, allowing them to see the search results. Clicking on one of the search results takes you to either a job opening page or one of the three organization pages to view all of its information.
+
+
+Sign-in and Registering Page:
+Username text field for containing the username.
+Password text field for containing the password.
+Sign in button is for submitting the username and password via SQL and PHP.
+Four text fields contain first name, last name, username and password are required element for register new account.
+Clicking Join button to submit the account information to database.
+Duplicate Interactive UI element:
+Since there are many duplicate buttons, I’ll only describe the duplicate button one time in order to make the description clear. These button appear in all the pages below.
+Homepage button will lead user return to the homepage.
+Searching bar contains the search keywords.
+User info button will display user information in database after click.
+Add photo button will read a photo file locally.
+Share update button will update the user information.
+Edit profile button is switch to the profile editing page.
+View profile button is switch to profile view page.
+Connection button is to see the account connection.
+Group button is to view the groups are connected to the account.
+User Home Page:
+ Update photo button sends update query to the database in order to update the photo.
+ Update status button sends update query to the database in order to update the status information.
+
+Profile Editing Page:
+Full name, occupation, city, states, school, summary, experience, education and skills text field contain the text will pass to the database via SQL.
+Update Info and Update button will send query order to database to update the information.
+
+Profile View Page:
+The four text fields display the summary, background,recommendations, followed group information about this account user.
+
+Search Page:
+Home, search,account setting, edit profile, view profile,connections and groups button which are the same to the previous page.
+The listed button in the left side of the page will display the results which only contain selected keyword.
+Next page button will display the next nine.
+View button will turn into job, company, group or university view page.
+
+Job View Page:
+The main content in the page is the description for the job in the text area in the page which is not editable for user.
+Apply button will send request or notification to the specific user who post the job.
+Save button will save the information of employer into database for checking later.
+
+Company View Page:
+Follow button will save the company information to the account, it can be implemented by store an ID of the company into the account database. 
+
+
+Group View Page:
+Text field displays the information about the group.
+Join button will send a request to the administrator or any authorized people of the group, after the administrator or the authorized people accept the request, the user will be in the group.
+
+University View Page:
+Text field display the information such as website, contact email, phone number and  address about the university.
+Follow button will save the company information to the account, it can be implemented by store an ID of the company into the account database. 
+
 ####Database
+
+#####DDL
+
+[Database Creation SQL](Database Creation SQL: https://github.com/MaddenMark1495/Career-Based-Social-Network/blob/master/DDL/LinkedOut.sql)
+
 
 
 ####Testing 
+
+
+[Testing Document](https://github.com/MaddenMark1495/Career-Based-Social-Network/wiki/Testing-Document)
+
 
 #####Unit Test
 
