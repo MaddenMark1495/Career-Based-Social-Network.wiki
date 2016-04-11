@@ -4,15 +4,19 @@
 
 ####General
 
+#####Updated Requirements Analysis and System Design 
+[Requirements Analysis ](https://github.com/MaddenMark1495/Career-Based-Social-Network/blob/master/Requirement%20Analysis%20and%20System%20Design-2.pdf)
+
+
 
 ####User Interface
 
--Sign-in and Registering page
--User Home Page
--Profile Editing page
--Profile View Page
--Search Page
--Job View Page
+- Sign-in and Registering page
+- User Home Page
+- Profile Editing page
+- Profile View Page
+- Search Page
+- Job View Page
 - Company View Page
 - Group View Page
 - University View Page
