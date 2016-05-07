@@ -15,6 +15,8 @@ LinkedOut has many features, but one of its main features is a messaging tool th
 
 - [Sprint 1] (https://github.com/MaddenMark1495/Career-Based-Social-Network/wiki/Sprint-1) 
 - [Sprint 2](https://github.com/MaddenMark1495/Career-Based-Social-Network/wiki/Sprint-2)
+- [Sprint 3](https://github.com/MaddenMark1495/Career-Based-Social-Network/wiki/Sprint-3)
+- [Sprint 4](https://github.com/MaddenMark1495/Career-Based-Social-Network/wiki/Sprint-4)
 
 
 ### Members
@@ -23,4 +25,3 @@ LinkedOut has many features, but one of its main features is a messaging tool th
 - Yaoxuan Luan
 - Bo Song
 - Mark Madden
-
