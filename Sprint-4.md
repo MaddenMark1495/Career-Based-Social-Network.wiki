@@ -1,22 +1,22 @@
 #Sprint 4
 
 ##Sprint 4: Development
--Luke: 
+- Luke: 
 	Working on searching for users and connecting with them
 
--Mark:
+- Mark:
 	Bootstrap HTML template for connections.php
 	Overall CSS and Bootstrap styling
 
--Scott:
+- Scott:
 	Top10.php data visualization
 	connections.php scripts
 	Working on editprofile.php
 	Bootstrap Navbar unification
 
--Eric:
+- Eric:
 	Working on editprofile.php
         Revising UI element for editprofile.php
 
--Yaoxuan:
+- Yaoxuan:
 	Working on editprofile.php
